@@ -13,7 +13,7 @@ The easiest place to start is the official website:
 Or download the latest DMG directly from
 **[GitHub Releases](https://github.com/Breeganzo/sidenote-app/releases/latest)**.
 
-1. Download `Sidenote-0.2.2.dmg`.
+1. Download `Sidenote-0.2.3.dmg`.
 2. Open the DMG and drag **Sidenote** into **Applications**.
 3. Open Sidenote once. macOS will say it cannot verify the developer; click **Done**.
 4. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**
@@ -25,7 +25,8 @@ Or download the latest DMG directly from
 
 Sidenote supports macOS 14.4 or later on Apple silicon and Intel Macs. The current build uses
 a stable self-signed identity rather than paid Apple notarization, which is why step 4 is
-required on first install.
+required on first install. The DMG includes a **Read me first** file with the same steps, and
+Sidenote now has its own app icon in Finder and Applications.
 
 ## See it before installing
 
