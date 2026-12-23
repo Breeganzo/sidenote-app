@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos · Sidenote</title>
+<meta name="description" content="Videos showing Sidenote in a call, how to install it, and the price.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Videos · Sidenote">
+<meta property="og:description" content="Videos showing Sidenote in a call, how to install it, and the price.">
+<meta property="og:url" content="https://breeganzo.github.io/sidenote-app/videos.html">
+<meta property="og:image" content="https://breeganzo.github.io/sidenote-app/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Crect x='10' y='14' width='44' height='36' rx='8' fill='none' stroke='%237cc4ff' stroke-width='4'/%3E%3Cpath d='M20 27h24M20 37h15' stroke='%237cc4ff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="name" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M19 27h26M19 38h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Sidenote</a>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="videos.html" class="on">Videos</a><a href="pricing.html">Pricing</a><a href="faq.html">Questions</a></nav>
+  <a class="btn sm off" data-download="Download" href="download.html">Coming soon</a>
+</div></header>
+<main>
+  <section class="hero center">
+    <h1>Videos</h1>
+    <p class="lead">Short videos that show what Sidenote does, how to install it and what it costs.</p>
+  </section>
+  <section>
+    <div class="videos">
+      <figure class="film"><video controls playsinline preload="none" poster="assets/demo-poster.jpg" src="assets/demo.mp4"></video><figcaption><b>Sidenote in a client call · 58 s</b>A hard question, a follow-up, a coding question, a design question, and what the other side sees.</figcaption></figure>
+      <figure class="film"><video controls playsinline preload="none" poster="assets/install-poster.jpg" src="assets/install.mp4"></video><figcaption><b>How to install · 36 s</b>The six steps, including the one-time Open Anyway step.</figcaption></figure>
+      <figure class="film"><video controls playsinline preload="none" poster="assets/pricing-poster.jpg" src="assets/pricing.mp4"></video><figcaption><b>Price and New Year offer · 21 s</b>Free from 25 December to 1 January, then ₹499 a month in January.</figcaption></figure>
+      <figure class="film"><video controls playsinline preload="none" poster="assets/promo-poster.jpg" src="assets/promo.mp4"></video><figcaption><b>What it is, in 22 seconds</b>The short version.</figcaption></figure>
+      <figure class="film"><video controls playsinline preload="none" poster="assets/practice-poster.jpg" src="assets/practice.mp4"></video><figcaption><b>Practising for an interview · 46 s</b>A friend plays the interviewer the night before; you rehearse, then say it yourself.</figcaption></figure>
+    </div>
+  </section>
+  <section class="last">
+    <h2>Try it on your next call</h2>
+    <p class="sub">Free from 25 December to 1 January. No payment details.</p>
+    <a class="btn off" data-download="Download for Mac" href="download.html">Download coming soon</a>
+  </section>
+
+
+  <footer>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:firexfreeze07@gmail.com">Contact</a>
+    <div style="margin-top:10px">© 2026 Sidenote.</div>
+  </footer>
+</main>
+<script>
+// The download button and version come from appcast.json, the same file the app reads for updates.
+fetch("appcast.json", {cache: "no-store"}).then(r => r.json()).then(feed => {
+  if (!feed.download) return;
+  document.querySelectorAll("[data-download]").forEach(b => { b.classList.remove("off"); b.textContent = b.dataset.download || "Download for Mac"; });
+  document.querySelectorAll("[data-version]").forEach(v => v.textContent = "Version " + feed.version + " · macOS 14.4 or later · Apple silicon and Intel");
+}).catch(() => {});
+// Only one video plays at a time.
+document.querySelectorAll("video").forEach(v => v.addEventListener("play", () =>
+  document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); })));
+</script>
+</body>
+</html>

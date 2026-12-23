@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.1/Sidenote-0.2.1.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.1/Sidenote-0.2.1.dmg",
-  "signature": "HA/Re0Dxy5DAogVI63NIXYJ8Tgk+arPqw2EilQOvpiVaGHx4V1t5cXyYopKb1iN10gFMC+A7nPeHrDcNrr6PDg==",
-  "notes": "Adds accounts, subscriptions, secure updates and the payment QR."
+  "version": "0.2.2",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.2/Sidenote-0.2.2.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.2/Sidenote-0.2.2.dmg",
+  "signature": "1DeTHm3EV1JLsmlbKizcP5ppoug9K+hYVUA6c8bChtt0LgxpSxYTZxLDTiqzuaIHux0Seu3wfI1HJTnwUobsCA==",
+  "notes": "Counts down the last three days before access ends, and checks your subscription every half hour."
 }

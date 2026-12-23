@@ -13,7 +13,7 @@ The easiest place to start is the official website:
 Or download the latest DMG directly from
 **[GitHub Releases](https://github.com/Breeganzo/sidenote-app/releases/latest)**.
 
-1. Download `Sidenote-0.2.1.dmg`.
+1. Download `Sidenote-0.2.2.dmg`.
 2. Open the DMG and drag **Sidenote** into **Applications**.
 3. Open Sidenote once. macOS will say it cannot verify the developer; click **Done**.
 4. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**
@@ -34,6 +34,7 @@ video and a pricing preview:
 
 - [Home and product demo](https://breeganzo.github.io/sidenote-app/)
 - [Features and real screenshots](https://breeganzo.github.io/sidenote-app/features.html)
+- [All product, install, pricing and practice videos](https://breeganzo.github.io/sidenote-app/videos.html)
 - [Pricing and payment flow](https://breeganzo.github.io/sidenote-app/pricing.html)
 - [Common questions](https://breeganzo.github.io/sidenote-app/faq.html)
 
