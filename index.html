@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidenote: a private meeting sidekick for Mac</title>
+<meta name="description" content="Sidenote listens to your call and puts short, natural answers on your screen. The panel stays on your side of a screen share. For Mac. Free until 1 January.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="name">Sidenote</div>
+  <nav><a href="#how">How it works</a><a href="#install">Install</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="badge">Free to use from 25 December to 1 January</div>
+    <h1>Never lose your thread in a meeting again.</h1>
+    <p>Sidenote listens to your call and puts a short, natural answer on your screen the moment you need one. Only you see it.</p>
+    <a id="download" class="btn off" href="#">Download coming soon</a>
+    <div class="small" id="version">For Mac, macOS 14.4 or later. Apple silicon and Intel.</div>
+  </section>
+
+  <h2 id="how">What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Hears the call</h3><p>It transcribes what the other person says through your speakers or headphones. It never records your microphone and never speaks.</p></div>
+    <div class="card"><h3>Answers on one key press</h3><p>Three to five sentences you can say out loud, or the exact commands and code when you are asked to do something.</p></div>
+    <div class="card"><h3>Reads your screen</h3><p>Press one key and it reads the error, code or slide in front of you. Up to five screenshots for a long page. No shutter sound, nothing saved.</p></div>
+    <div class="card"><h3>Knows your work</h3><p>Add your project notes and it answers questions about your work from them, and says so honestly when something is not in them.</p></div>
+    <div class="card"><h3>Stays on your side</h3><p>The panel is left out of screen sharing and recordings on the setups we tested. A built-in test checks your own Mac.</p></div>
+    <div class="card"><h3>Private by design</h3><p>You use your own free Groq key. Your meetings, notes and key stay on your Mac. Our server only knows your email and subscription.</p></div>
+  </div>
+
+  <h2 id="install">Install in two minutes</h2>
+  <ol class="steps">
+    <li><b>Download and open the file</b><span>Open <code>Sidenote.dmg</code> and drag Sidenote into Applications.</span></li>
+    <li><b>Open Sidenote once</b><span>macOS will say it cannot verify the app. That is expected: Sidenote is from an independent developer. Click <b style="display:inline">Done</b>.</span></li>
+    <li><b>Allow it</b><span>Open System Settings › Privacy &amp; Security, scroll down, and click <b style="display:inline">Open Anyway</b> next to Sidenote. Confirm with your password or Touch ID.</span></li>
+    <li><b>Create your account</b><span>Click <b style="display:inline">Account</b> in the panel, enter an email and a password, and you are in.</span></li>
+    <li><b>Add your free Groq key</b><span>Create a key at <a href="https://console.groq.com/keys">console.groq.com/keys</a> (free, no card) and paste it when Sidenote asks. It is stored in your Mac's Keychain.</span></li>
+    <li><b>Allow audio and screen</b><span>macOS asks once for "Screen &amp; System Audio Recording". Allow it so Sidenote can hear the call and read your screen when you ask.</span></li>
+  </ol>
+  <p class="note">Step 3 is needed once. You do it only for apps you trust, and it is why we publish a checksum with every download.</p>
+
+  <h2 id="pricing">Pricing</h2>
+  <div class="price">
+    <div class="card"><div class="tag ok">Now</div><div class="amount">Free</div><p>25 December 2026 to 1 January 2027. Every feature. No payment details.</p></div>
+    <div class="card hl"><div class="tag">New Year offer</div><div class="amount">₹499<small> / month</small></div><p><s>₹999</s> for every month you pay for in January 2027.</p></div>
+    <div class="card"><div class="tag" style="color:var(--dim)">From February</div><div class="amount">₹999<small> / month</small></div><p>One payment, one month. Nothing renews by itself.</p></div>
+  </div>
+  <p class="small">You also need a Groq API key. Groq's free tier is enough for normal use; if you choose a paid Groq plan, that is between you and Groq.</p>
+  <h3>How to pay</h3>
+  <ol class="steps">
+    <li><b>Open Account › Subscribe in Sidenote</b><span>It shows the amount and a UPI QR code.</span></li>
+    <li><b>Pay with any UPI app</b><span>Google Pay, PhonePe, Paytm or your bank's app.</span></li>
+    <li><b>Enter the reference number</b><span>Copy the 12-digit UPI reference from your payment and submit it in Sidenote.</span></li>
+    <li><b>Wait for approval</b><span>Payments are checked by hand, usually within a few hours. Sidenote unlocks by itself.</span></li>
+  </ol>
+  <img class="qr" src="assets/upi-qr.png" alt="UPI payment QR code" onerror="this.remove()">
+
+  <h2 id="faq">Questions</h2>
+  <details><summary>Is it really invisible when I share my screen?</summary><p>On the Macs and capture methods we tested, yes: the panel was left out of screenshots, live screen streams and a Chrome "share entire screen". Apple does not guarantee this behaviour and it can change with a macOS update, so Sidenote warns you after an update until you re-run its hiding test. Always check once in the meeting app you use.</p></details>
+  <details><summary>Does anyone else hear or see anything?</summary><p>No. Sidenote never speaks, never joins the call, and adds nothing to your audio or video.</p></details>
+  <details><summary>What leaves my Mac?</summary><p>Call audio, screenshots you take, your typed prompts and your notes go to Groq, under your own key, to produce the transcript and answers. Your email, subscription and an anonymous device code go to our account server. Nothing else.</p></details>
+  <details><summary>Why do I need my own Groq key?</summary><p>It keeps your meeting data between you and Groq, and it keeps the price low. Creating a key takes a minute and is free.</p></details>
+  <details><summary>Does it work with Teams, Zoom and Google Meet?</summary><p>It hears whatever your Mac plays, so it does not depend on the meeting app. Hiding uses the same system feature in all of them, but check your own setup once before relying on it.</p></details>
+  <details><summary>Is there a Windows version?</summary><p>Not yet. Sidenote is Mac only.</p></details>
+  <details><summary>Can I use it on two Macs?</summary><p>Yes, one account works on two Macs.</p></details>
+  <details><summary>Where is it appropriate to use?</summary><p>Your own meetings, client calls, demos and presentations. Tell people when your workplace or local law requires consent for transcription. Do not use it in exams, proctored assessments or interviews where outside help is not allowed.</p></details>
+
+  <footer>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:firexfreeze07@gmail.com">Contact</a>
+    <div style="margin-top:10px">© 2026 Sidenote.</div>
+  </footer>
+</main>
+<script>
+// The download button and version come from appcast.json, the same file the app reads for updates.
+fetch("appcast.json").then(r => r.json()).then(feed => {
+  if (!feed.download) return;
+  const button = document.getElementById("download");
+  button.href = feed.download; button.textContent = "Download for Mac"; button.classList.remove("off");
+  document.getElementById("version").textContent = "Version " + feed.version + ". macOS 14.4 or later. Apple silicon and Intel.";
+}).catch(() => {});
+</script>
+</body>
+</html>
