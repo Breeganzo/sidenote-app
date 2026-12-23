@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions · Sidenote</title>
+<meta name="description" content="Answers to common questions about Sidenote: screen sharing, privacy, the Groq key, supported apps and devices.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Questions · Sidenote">
+<meta property="og:description" content="Answers to common questions about Sidenote: screen sharing, privacy, the Groq key, supported apps and devices.">
+<meta property="og:url" content="https://breeganzo.github.io/sidenote-app/faq.html">
+<meta property="og:image" content="https://breeganzo.github.io/sidenote-app/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Crect x='10' y='14' width='44' height='36' rx='8' fill='none' stroke='%237cc4ff' stroke-width='4'/%3E%3Cpath d='M20 27h24M20 37h15' stroke='%237cc4ff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="name" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M19 27h26M19 38h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Sidenote</a>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="faq.html" class="on">Questions</a></nav>
+  <a class="btn sm off" data-download="Download" href="download.html">Coming soon</a>
+</div></header>
+<main>
+  <section class="hero center">
+    <h1>Questions</h1>
+    <p class="lead">Short answers to what people ask most.</p>
+  </section>
+  <section id="faq">
+  <details><summary>Is it really invisible when I share my screen?</summary><p>On the Macs and capture methods we tested, yes: the panel was left out of screenshots, live screen streams and a Chrome "share entire screen". Apple does not guarantee this behaviour and it can change with a macOS update, so Sidenote warns you after an update until you re-run its hiding test. Always check once in the meeting app you use.</p></details>
+  <details><summary>Does anyone else hear or see anything?</summary><p>No. Sidenote never speaks, never joins the call, and adds nothing to your audio or video.</p></details>
+  <details><summary>What leaves my Mac?</summary><p>Call audio, screenshots you take, your typed prompts and your notes go to Groq, under your own key, to produce the transcript and answers. Your email, subscription and an anonymous device code go to our account server. Nothing else.</p></details>
+  <details><summary>Why do I need my own Groq key?</summary><p>It keeps your meeting data between you and Groq, and it keeps the price low. Creating a key takes a minute and is free.</p></details>
+  <details><summary>Does it work with Teams, Zoom and Google Meet?</summary><p>It hears whatever your Mac plays, so it does not depend on the meeting app. Hiding uses the same system feature in all of them, but check your own setup once before relying on it.</p></details>
+  <details><summary>Is there a Windows version?</summary><p>Not yet. Sidenote is Mac only.</p></details>
+  <details><summary>Can I use it on two Macs?</summary><p>Yes, one account works on two Macs.</p></details>
+  <details><summary>Where is it appropriate to use?</summary><p>Your own meetings, client calls, demos and presentations. Tell people when your workplace or local law requires consent for transcription. Do not use it in exams, proctored assessments or interviews where outside help is not allowed.</p></details>
+  </section>
+
+
+  <section class="last">
+    <h2>Try it on your next call</h2>
+    <p class="sub">Free from 25 December to 1 January. No payment details.</p>
+    <a class="btn off" data-download="Download for Mac" href="download.html">Download coming soon</a>
+  </section>
+
+
+  <footer>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:firexfreeze07@gmail.com">Contact</a>
+    <div style="margin-top:10px">© 2026 Sidenote.</div>
+  </footer>
+</main>
+<script>
+// The download button and version come from appcast.json, the same file the app reads for updates.
+fetch("appcast.json", {cache: "no-store"}).then(r => r.json()).then(feed => {
+  if (!feed.download) return;
+  document.querySelectorAll("[data-download]").forEach(b => { b.classList.remove("off"); b.textContent = b.dataset.download || "Download for Mac"; });
+  document.querySelectorAll("[data-version]").forEach(v => v.textContent = "Version " + feed.version + " · macOS 14.4 or later · Apple silicon and Intel");
+}).catch(() => {});
+// Only one video plays at a time.
+document.querySelectorAll("video").forEach(v => v.addEventListener("play", () =>
+  document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); })));
+</script>
+</body>
+</html>

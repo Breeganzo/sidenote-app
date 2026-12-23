@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Sidenote for Mac</title>
+<meta name="description" content="Download Sidenote for Mac and follow six short steps to install it.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Download Sidenote for Mac">
+<meta property="og:description" content="Download Sidenote for Mac and follow six short steps to install it.">
+<meta property="og:url" content="https://breeganzo.github.io/sidenote-app/">
+<meta property="og:image" content="https://breeganzo.github.io/sidenote-app/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Crect x='10' y='14' width='44' height='36' rx='8' fill='none' stroke='%237cc4ff' stroke-width='4'/%3E%3Cpath d='M20 27h24M20 37h15' stroke='%237cc4ff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="name" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M19 27h26M19 38h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Sidenote</a>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="faq.html">Questions</a></nav>
+</div></header>
+<main>
+  <section class="hero center">
+    <h1 id="title">Download Sidenote</h1>
+    <p class="lead" id="status">Getting the latest version…</p>
+    <a id="file" class="btn off" href="#">Download for Mac</a>
+    <div class="small" id="detail">macOS 14.4 or later. Apple silicon and Intel.</div>
+  </section>
+
+  <section>
+    <h2>Then install it</h2>
+    <p class="sub">macOS asks you to confirm once, because Sidenote comes from an independent developer.</p>
+    <div class="split top">
+      <figure class="film"><video controls playsinline preload="none" poster="assets/install-poster.jpg" src="assets/install.mp4"></video></figure>
+      <div>
+  <ol class="steps">
+    <li><b>Download and open the file</b><span>Open <code>Sidenote.dmg</code> and drag Sidenote into Applications.</span></li>
+    <li><b>Open Sidenote once</b><span>macOS will say it cannot verify the app. That is expected: Sidenote is from an independent developer. Click <b style="display:inline">Done</b>.</span></li>
+    <li><b>Allow it</b><span>Open System Settings › Privacy &amp; Security, scroll down, and click <b style="display:inline">Open Anyway</b> next to Sidenote. Confirm with your password or Touch ID.</span></li>
+    <li><b>Create your account</b><span>Click <b style="display:inline">Account</b> in the panel, enter an email and a password, and you are in.</span></li>
+    <li><b>Add your free Groq key</b><span>Create a key at <a href="https://console.groq.com/keys">console.groq.com/keys</a> (free, no card) and paste it when Sidenote asks. It is stored in your Mac's Keychain.</span></li>
+    <li><b>Allow audio and screen</b><span>macOS asks once for "Screen &amp; System Audio Recording". Allow it so Sidenote can hear the call and read your screen when you ask.</span></li>
+  </ol>
+      </div>
+    </div>
+    <p class="note">Stuck? Write to <a href="mailto:firexfreeze07@gmail.com">firexfreeze07@gmail.com</a> and say which step you are on.</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:firexfreeze07@gmail.com">Contact</a>
+    <div style="margin-top:10px">© 2026 Sidenote.</div>
+  </footer>
+</main>
+<script>
+// The file address comes from appcast.json, so this page always gives the newest version.
+fetch("appcast.json", {cache: "no-store"}).then(r => r.json()).then(feed => {
+  if (!feed.download) throw new Error("no download yet");
+  const file = document.getElementById("file");
+  file.href = feed.download; file.classList.remove("off");
+  document.getElementById("title").textContent = "Your download is starting";
+  document.getElementById("status").textContent = "Sidenote " + feed.version + " for Mac. If nothing happens, press the button.";
+  const sum = feed.download.replace(/\.dmg$/, ".sha256");
+  document.getElementById("detail").innerHTML = 'macOS 14.4 or later · Apple silicon and Intel · <a href="' + sum + '">checksum</a>';
+  // Start the download once per visit; the page stays open so the steps below can be followed.
+  if (!sessionStorage.getItem("started")) { sessionStorage.setItem("started", "1"); setTimeout(() => { location.href = feed.download; }, 900); }
+}).catch(() => {
+  document.getElementById("status").textContent = "The download is not available yet. Please check back soon.";
+});
+</script>
+</body>
+</html>

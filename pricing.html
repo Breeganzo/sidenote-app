@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing · Sidenote</title>
+<meta name="description" content="Sidenote is free from 25 December to 1 January, then ₹499 a month in January and ₹999 a month after.">
+<meta name="theme-color" content="#0b0d12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pricing · Sidenote">
+<meta property="og:description" content="Sidenote is free from 25 December to 1 January, then ₹499 a month in January and ₹999 a month after.">
+<meta property="og:url" content="https://breeganzo.github.io/sidenote-app/pricing.html">
+<meta property="og:image" content="https://breeganzo.github.io/sidenote-app/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Crect x='10' y='14' width='44' height='36' rx='8' fill='none' stroke='%237cc4ff' stroke-width='4'/%3E%3Cpath d='M20 27h24M20 37h15' stroke='%237cc4ff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="name" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M19 27h26M19 38h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Sidenote</a>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="pricing.html" class="on">Pricing</a><a href="faq.html">Questions</a></nav>
+  <a class="btn sm off" data-download="Download" href="download.html">Coming soon</a>
+</div></header>
+<main>
+  <section class="hero center">
+    <h1>Pricing</h1>
+    <p class="lead">One payment, one month. Nothing renews by itself.</p>
+  </section>
+  <section id="pricing">
+    <figure class="film narrow"><video controls playsinline preload="none" poster="assets/pricing-poster.jpg" src="assets/pricing.mp4"></video><figcaption>The offer in 20 seconds</figcaption></figure>
+    <div class="price">
+      <div class="card"><div class="tag ok">Now</div><div class="amount">Free</div><p>25 December 2026 to 1 January 2027. Every feature. No payment details.</p></div>
+      <div class="card hl"><div class="tag">New Year offer</div><div class="amount">₹499<small> / month</small></div><p><s>₹999</s> for every month you pay for in January 2027.</p></div>
+      <div class="card"><div class="tag" style="color:var(--dim)">From February</div><div class="amount">₹999<small> / month</small></div><p>One payment, one month. Nothing renews by itself.</p></div>
+    </div>
+    <p class="small">You also need a Groq API key. Groq's free tier is enough for normal use; if you choose a paid Groq plan, that is between you and Groq.</p>
+  <h3>How to pay</h3>
+  <ol class="steps">
+    <li><b>Open Account › Subscribe in Sidenote</b><span>It shows the amount to pay and a UPI QR code.</span></li>
+    <li><b>Pay with any UPI app</b><span>Google Pay, PhonePe, Paytm or your bank's app.</span></li>
+    <li><b>Enter the reference number</b><span>Copy the 12-digit UPI reference from your payment and submit it in Sidenote.</span></li>
+    <li><b>Wait for approval</b><span>Payments are checked by hand, usually within a few hours. Sidenote unlocks by itself.</span></li>
+  </ol>
+  <p class="note">The QR code is shown inside Sidenote, under Account › Subscribe, once you are signed in. That way your payment is matched to your account.</p>
+  </section>
+
+
+  <section class="last">
+    <h2>Try it on your next call</h2>
+    <p class="sub">Free from 25 December to 1 January. No payment details.</p>
+    <a class="btn off" data-download="Download for Mac" href="download.html">Download coming soon</a>
+  </section>
+
+
+  <footer>
+    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="mailto:firexfreeze07@gmail.com">Contact</a>
+    <div style="margin-top:10px">© 2026 Sidenote.</div>
+  </footer>
+</main>
+<script>
+// The download button and version come from appcast.json, the same file the app reads for updates.
+fetch("appcast.json", {cache: "no-store"}).then(r => r.json()).then(feed => {
+  if (!feed.download) return;
+  document.querySelectorAll("[data-download]").forEach(b => { b.classList.remove("off"); b.textContent = b.dataset.download || "Download for Mac"; });
+  document.querySelectorAll("[data-version]").forEach(v => v.textContent = "Version " + feed.version + " · macOS 14.4 or later · Apple silicon and Intel");
+}).catch(() => {});
+// Only one video plays at a time.
+document.querySelectorAll("video").forEach(v => v.addEventListener("play", () =>
+  document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); })));
+</script>
+</body>
+</html>

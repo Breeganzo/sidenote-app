@@ -8,7 +8,7 @@ It never speaks or joins the meeting.
 
 The easiest place to start is the official website:
 
-**[Download Sidenote and read the install guide](https://breeganzo.github.io/sidenote-app/)**
+**[Download Sidenote and follow the illustrated install guide](https://breeganzo.github.io/sidenote-app/download.html)**
 
 Or download the latest DMG directly from
 **[GitHub Releases](https://github.com/Breeganzo/sidenote-app/releases/latest)**.
@@ -27,11 +27,24 @@ Sidenote supports macOS 14.4 or later on Apple silicon and Intel Macs. The curre
 a stable self-signed identity rather than paid Apple notarization, which is why step 4 is
 required on first install.
 
+## See it before installing
+
+The public site includes the real app screenshots, a one-minute product demo, a short install
+video and a pricing preview:
+
+- [Home and product demo](https://breeganzo.github.io/sidenote-app/)
+- [Features and real screenshots](https://breeganzo.github.io/sidenote-app/features.html)
+- [Pricing and payment flow](https://breeganzo.github.io/sidenote-app/pricing.html)
+- [Common questions](https://breeganzo.github.io/sidenote-app/faq.html)
+
 ## Pricing and payment
 
 Current pricing and the payment instructions are shown on the
-[official website](https://breeganzo.github.io/sidenote-app/#pricing). Payment is by UPI and
-is checked manually before access is extended. Nothing renews automatically.
+[pricing page](https://breeganzo.github.io/sidenote-app/pricing.html). Payment starts inside
+the signed-in app under **Account > Subscribe**, where Sidenote shows the server-controlled
+price and UPI QR. You submit the payment reference, and it is checked manually before access
+is extended. Nothing renews automatically. The QR is deliberately not published on the
+website because a website payment could not be matched reliably to a Sidenote account.
 
 ## Privacy and appropriate use
 
@@ -50,6 +63,7 @@ or interviews where outside assistance is prohibited.
 
 ## About this repository
 
-This is the public website and release repository. It contains the website, signed update
-feed, payment QR, and downloadable release files. The application source code is maintained
-separately in a private repository and is not published here.
+This is the public website and release repository. It contains the website, public demo
+media, signed update feed, and downloadable release files. The payment QR and application
+source code are maintained separately in the private source repository and are not published
+here.
