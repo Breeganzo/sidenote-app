@@ -1,7 +1,7 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.4/Sidenote-Windows-0.1.4.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.4/Sidenote-Windows-0.1.4.zip",
-  "signature": "XH/NP5G/r5Ay0OpVaqUu0btPyU1o+NMvKa+osfHg+C7e3IYTF2TK98Dkwwmvcy7rgFrPosz4MoIxM71Y4cnQCQ==",
-  "notes": "Paying with PayPal: Open PayPal is the main button until you have clicked it"
+  "version": "0.1.5",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.5/Sidenote-Windows-0.1.5.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.5/Sidenote-Windows-0.1.5.zip",
+  "signature": "UjlX1PaLsvNlAENSAR40x5l5Db4oNV82MnqHEfyAiANBk66t1IDmd7/A7tAxHyLm9XD7DPFTXWCsmmERIPlqDw==",
+  "notes": "Subscribe opens the UPI code in India and PayPal elsewhere, each with a button for the other way; the panel shows how long each answer took"
 }
