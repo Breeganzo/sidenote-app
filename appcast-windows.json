@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.1/Sidenote-Windows-0.1.1.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.1/Sidenote-Windows-0.1.1.zip",
-  "signature": "yTICrfw2cvA7JYqNNSWp9RRF5gXwu8KWD5+FqBb07tomJXVGonPxv5UBeLpD0YYCVywXvEXM0X5cz+sGe3PMBQ==",
-  "notes": "Key button to add or change your Groq key without blocking; drag any edge to resize; the chat keeps the whole meeting; Screenshot adds your screen to the chat; Auto answers after 5 seconds of silence."
+  "version": "0.1.2",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.2/Sidenote-Windows-0.1.2.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.2/Sidenote-Windows-0.1.2.zip",
+  "signature": "i7H6ewxhXXjvU83nmv09mdAo9rPsUqul90RiksAs7ElCUShDZ+j/6M9ceioyXnMhIQEeJWWSaNXjCQzlRDtFAw==",
+  "notes": "The chat follows each new answer; words appear every few seconds while someone talks; Hide shrinks to a small Show button and opening Sidenote again brings the same panel back."
 }
