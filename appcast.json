@@ -1,7 +1,7 @@
 {
-  "version": "0.2.4",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.4/Sidenote-0.2.4.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.4/Sidenote-0.2.4.dmg",
-  "signature": "QBrCwYQi3FcnGjlE6rixUORZ7m7SFgSsN4TQqGszG1kTyB19A7jM3231ul4cnJqfEOgT0qBhkItGUXibN0nbAw==",
-  "notes": "Clearer install guide in the download, with the Groq key link."
+  "version": "0.2.5",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.5/Sidenote-0.2.5.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.5/Sidenote-0.2.5.dmg",
+  "signature": "T9myFviUSHxQ/brxvqm4yvW/7Ezu3dH2Ut1Kq+Zi5lE2ZR6qJWz9AtDvvOiv7GycHdPQQTkda2OBQWpirV8EAg==",
+  "notes": "Key button to add or change your Groq key without blocking; the chat keeps the whole meeting and follows the newest answer; Screenshot adds your screen to the chat; Auto answers after 5 seconds of silence."
 }
