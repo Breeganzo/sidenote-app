@@ -1,7 +1,7 @@
 {
-  "version": "0.2.7",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.7/Sidenote-0.2.7.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.7/Sidenote-0.2.7.dmg",
-  "signature": "iyMM2jDQcjX2GnuYvL7M6jlna4lKkK8gyYPJLAgYmw/T5AYq+SSbOkRh6eaojuP0PxMPwzhHKu/r1lAEbtepAw==",
-  "notes": "Pay with PayPal in euros from outside India; the app shows both the rupee and the euro price"
+  "version": "0.2.8",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.8/Sidenote-0.2.8.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.8/Sidenote-0.2.8.dmg",
+  "signature": "f1njBLPshFD07IYFYHH4geu/w/8t1oBQEvPbUNc8abPbwPeqUuvHgXajIUJCKvu7/floyWvfXJfhCXPWw+zFDg==",
+  "notes": "Paying with PayPal: Open PayPal is the main button until you have clicked it"
 }
