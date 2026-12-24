@@ -95,6 +95,8 @@
 function show(platform) {
   document.querySelectorAll("[data-tab]").forEach(tab => tab.classList.toggle("on", tab.dataset.tab === platform));
   document.querySelectorAll("[data-steps]").forEach(steps => steps.hidden = steps.dataset.steps !== platform);
+  // The outlined card is always the one whose steps are showing.
+  document.querySelectorAll(".platform").forEach(card => card.classList.toggle("mine", card.id === platform));
 }
 document.querySelectorAll("[data-tab]").forEach(tab => tab.addEventListener("click", () => show(tab.dataset.tab)));
 
@@ -116,7 +118,7 @@ Sidenote.feeds.then(found => {
 
   // The visitor's own computer comes first and is the one that starts by itself.
   const mine = Sidenote.onWindows ? "windows" : "mac", feed = found[mine];
-  document.getElementById(mine).classList.add("mine");
+  show(mine);
   if (!found.mac && !found.windows) {
     status.textContent = "The download is not available yet. Please check back soon.";
   } else if (Sidenote.onPhone) {

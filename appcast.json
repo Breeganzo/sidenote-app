@@ -1,7 +1,7 @@
 {
-  "version": "0.2.3",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.3/Sidenote-0.2.3.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.3/Sidenote-0.2.3.dmg",
-  "signature": "SxSIAHtaHFaUJLEHqM2qt6+HFU8nOExmKusZwkVBaBlv17y39FBas0Hx1smAQ2A4+uE/XRr2+Wl38hZdzVVIDg==",
-  "notes": "Adds the app icon and a read-me in the download."
+  "version": "0.2.4",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.4/Sidenote-0.2.4.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.4/Sidenote-0.2.4.dmg",
+  "signature": "QBrCwYQi3FcnGjlE6rixUORZ7m7SFgSsN4TQqGszG1kTyB19A7jM3231ul4cnJqfEOgT0qBhkItGUXibN0nbAw==",
+  "notes": "Clearer install guide in the download, with the Groq key link."
 }
