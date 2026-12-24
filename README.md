@@ -9,7 +9,7 @@ share, and it never speaks.
 | | |
 | --- | --- |
 | **Mac** | macOS 14.4 or later, Apple silicon and Intel. [Download](https://breeganzo.github.io/sidenote-app/download.html) |
-| **Windows** | Windows 10 (version 2004 or later) or Windows 11. Coming soon; the download page will offer it as soon as it has been tested. |
+| **Windows** | Windows 10 (version 2004 or later) or Windows 11. [Download](https://breeganzo.github.io/sidenote-app/download.html?as=windows) |
 
 ## Install
 
@@ -22,12 +22,14 @@ In short:
 1. Download and open Sidenote. Your computer asks you to confirm once, because Sidenote
    comes from an independent developer.
 2. Click **Account** and create your account.
-3. Paste in your free Groq key from [console.groq.com/keys](https://console.groq.com/keys).
+3. Add your free Groq key from [console.groq.com/keys](https://console.groq.com/keys): paste it into the key
+   box at the top of the panel and click **Save**. Sidenote cannot answer until this is done.
 
 ## Price
 
 Free from 25 December 2026 to 1 January 2027. Then ₹999 a month (₹499 in January 2027).
-One payment gives one month; nothing renews by itself. Details on the
+One payment gives one month; nothing renews by itself. One account works on a Mac and a
+Windows PC, on up to two computers. Details on the
 [pricing page](https://breeganzo.github.io/sidenote-app/pricing.html).
 
 ## Use it fairly
