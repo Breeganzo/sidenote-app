@@ -1,7 +1,7 @@
 {
-  "version": "0.1.2",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.2/Sidenote-Windows-0.1.2.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.2/Sidenote-Windows-0.1.2.zip",
-  "signature": "i7H6ewxhXXjvU83nmv09mdAo9rPsUqul90RiksAs7ElCUShDZ+j/6M9ceioyXnMhIQEeJWWSaNXjCQzlRDtFAw==",
-  "notes": "The chat follows each new answer; words appear every few seconds while someone talks; Hide shrinks to a small Show button and opening Sidenote again brings the same panel back."
+  "version": "0.1.3",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.3/Sidenote-Windows-0.1.3.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/windows-v0.1.3/Sidenote-Windows-0.1.3.zip",
+  "signature": "9grJVF/5GwcsMbFZLTDffw3aNfKd//a5AL49WOF4/ag+1q6l/Ii+a9qhjhhz6Kez4CVtoYu6IyLJWPy+XeA7AQ==",
+  "notes": "Pay with PayPal in euros from outside India; the app shows both the rupee and the euro price"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "0.2.6",
-  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.6/Sidenote-0.2.6.zip",
-  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.6/Sidenote-0.2.6.dmg",
-  "signature": "6ZdObaNGty4MTsLwkXfxinw6IhjSmjwDXLrGhm7APhBhJzMMZPKoFaZmNfzFzAQjgNKAMOThCGqPNJNemXbqCg==",
-  "notes": "The chat follows each new answer; words appear every few seconds while someone talks; Hide shrinks to a small Show button and opening Sidenote again brings the same panel back."
+  "version": "0.2.7",
+  "url": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.7/Sidenote-0.2.7.zip",
+  "download": "https://github.com/Breeganzo/sidenote-app/releases/download/v0.2.7/Sidenote-0.2.7.dmg",
+  "signature": "iyMM2jDQcjX2GnuYvL7M6jlna4lKkK8gyYPJLAgYmw/T5AYq+SSbOkRh6eaojuP0PxMPwzhHKu/r1lAEbtepAw==",
+  "notes": "Pay with PayPal in euros from outside India; the app shows both the rupee and the euro price"
 }

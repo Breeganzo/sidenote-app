@@ -27,7 +27,7 @@ In short:
 
 ## Price
 
-Free from 25 December 2026 to 1 January 2027. Then ₹999 a month (₹499 in January 2027).
+Free from 25 December 2026 to 1 January 2027. Then ₹999 or €10 a month (₹499 or €5 in January 2027). Pay by UPI in India, or with PayPal anywhere else.
 One payment gives one month; nothing renews by itself. One account works on a Mac and a
 Windows PC, on up to two computers. Details on the
 [pricing page](https://breeganzo.github.io/sidenote-app/pricing.html).
