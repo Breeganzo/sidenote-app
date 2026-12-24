@@ -35,7 +35,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="7.500" height="7.500" rx="1.200"/><rect x="13" y="3.500" width="7.500" height="7.500" rx="1.200"/><rect x="3.500" y="13" width="7.500" height="7.500" rx="1.200"/><rect x="13" y="13" width="7.500" height="7.500" rx="1.200"/></svg>
         <h3>Windows</h3>
         <p data-detail>Windows 10 (version 2004 or later) or Windows 11</p>
-        <a class="btn ghost" href="mailto:firexfreeze07@gmail.com?subject=Tell%20me%20when%20Sidenote%20for%20Windows%20is%20ready" data-get>Email me when it is ready</a>
+        <a class="btn off" href="#" data-get>Not available yet</a>
       </div>
     </div>
   </section>
@@ -65,7 +65,7 @@
     </div>
 
     <div data-steps="windows" hidden>
-      <p class="note" id="pending">Sidenote for Windows is in final testing on real PCs, so its download is not open yet. These are the steps you will follow when it is.</p>
+      <p class="note" id="pending" hidden>The Windows download is not available right now. These are the steps you will follow when it is.</p>
       <p class="sub">Windows asks you to confirm once, because Sidenote comes from an independent developer.</p>
       <div class="split top">
         <figure class="film"><video controls playsinline preload="none" poster="assets/install-windows-poster.jpg" src="assets/install-windows.mp4"></video></figure>
@@ -104,19 +104,19 @@ Sidenote.feeds.then(found => {
     const card = document.getElementById(id), button = card.querySelector("[data-get]");
     if (!feed) return;
     button.href = feed.download;
-    button.textContent = "Download for " + name;
+    button.textContent = "Download";
+    button.setAttribute("aria-label", "Download Sidenote for " + name);
     button.classList.remove("off");
     card.querySelector("[data-detail]").textContent = "Version " + feed.version + " · " + needs;
     button.addEventListener("click", () => show(id));
   };
   fill("mac", found.mac, "Mac", "macOS 14.4 or later · Apple silicon and Intel");
   fill("windows", found.windows, "Windows", "Windows 10 (2004 or later) or 11");
-  if (found.windows) document.getElementById("pending").hidden = true;
+  document.getElementById("pending").hidden = !!found.windows;
 
   // The visitor's own computer comes first and is the one that starts by itself.
   const mine = Sidenote.onWindows ? "windows" : "mac", feed = found[mine];
   document.getElementById(mine).classList.add("mine");
-  if (Sidenote.onWindows) document.querySelector(".platforms").prepend(document.getElementById("windows"));
   if (!found.mac && !found.windows) {
     status.textContent = "The download is not available yet. Please check back soon.";
   } else if (Sidenote.onPhone) {
@@ -124,7 +124,7 @@ Sidenote.feeds.then(found => {
   } else if (!feed) {
     show(mine);
     status.textContent = Sidenote.onWindows
-      ? "Sidenote for Windows is in final testing. Send us an email and we will write to you the day it is ready. The Mac version is ready now."
+      ? "The Windows version is not available right now. The Mac version is ready."
       : "The Mac version is not available yet. Please check back soon.";
   } else {
     show(mine);

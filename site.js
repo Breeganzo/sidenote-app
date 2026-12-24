@@ -22,12 +22,8 @@
   window.Sidenote = { feeds: feeds, onWindows: windows, onPhone: phone };
 
   feeds.then(function (found) {
-    // The small button in the top bar: the visitor's own computer.
+    // The small button in the top bar always says "Download" and opens the page with both.
     var mine = windows ? "windows" : "mac";
-    document.querySelectorAll("[data-download]").forEach(function (button) {
-      button.classList.remove("off");
-      button.textContent = found[mine] ? "Download for " + (windows ? "Windows" : "Mac") : "Get Sidenote";
-    });
     // The pairs of buttons, one per computer. The visitor's own is the bright one.
     document.querySelectorAll("[data-os]").forEach(function (button) {
       var os = button.getAttribute("data-os"), name = os === "windows" ? "Windows" : "Mac";
