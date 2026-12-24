@@ -92,10 +92,33 @@ footer { border-top:1px solid var(--line); margin-top:60px; padding-top:22px; co
 footer a { color:var(--dim); margin-right:16px; }
 .doc { max-width:820px; }
 .doc h1 { font-size:36px; margin:40px 0 6px; } .doc h2 { font-size:21px; margin:34px 0 8px; } .doc p, .doc li { color:#c9d1de; } .doc .draft { background:rgba(255,209,102,.1); border:1px solid rgba(255,209,102,.35); color:var(--gold); padding:10px 14px; border-radius:10px; font-size:14.5px; }
-code { background:#1c2230; padding:2px 6px; border-radius:6px; font-size:.92em; }
+code { background:#1c2230; padding:2px 6px; border-radius:6px; font-size:.92em; white-space:nowrap; }
+
+/* Download page: one card per computer, and a switch between the two sets of install steps. */
+.platforms { display:grid; grid-template-columns:repeat(2,minmax(0,300px)); gap:18px; justify-content:center; margin-top:8px; }
+.platform { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:26px 22px 24px; text-align:center; }
+.platform.mine { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+.platform svg { width:38px; height:38px; fill:none; stroke:var(--accent); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+.platform h3 { margin:8px 0 4px; font-size:21px; }
+.platform p { margin:0 0 18px; color:var(--dim); font-size:14.5px; min-height:44px; }
+.platform .btn { display:block; font-size:16.5px; padding:12px 14px; }
+.cta.mid { justify-content:center; }
+.videos.even .film:first-child { grid-column:auto; max-width:none; }
+.pair { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.card.os { padding:26px; }
+.card.os svg { width:34px; height:34px; fill:none; stroke:var(--accent); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; float:right; }
+.card.os h3 { font-size:21px; margin:6px 0 10px; }
+.card.os ul { margin:0 0 20px; padding-left:20px; color:var(--dim); font-size:15.5px; }
+.card.os li { margin-bottom:6px; }
+.tabs { display:inline-flex; gap:4px; padding:4px; background:var(--card); border:1px solid var(--line); border-radius:12px; margin:0 0 18px; }
+.tabs button { font-weight:600; font-size:15px; font-family:inherit; color:var(--dim); background:none; border:0; border-radius:9px; padding:8px 16px; cursor:pointer; }
+.tabs button.on { background:var(--accent); color:#06121d; }
+.tabs button:focus-visible, .btn:focus-visible { outline:2px solid var(--text); outline-offset:2px; }
+[hidden] { display:none !important; }
 
 @media (max-width:860px) {
-  .split, .flow, .grid, .price, .videos { grid-template-columns:1fr; }
+  .split, .flow, .grid, .price, .videos, .platforms, .pair { grid-template-columns:1fr; }
+  .platforms { max-width:340px; margin-left:auto; margin-right:auto; }
   .split { gap:30px; }
   .bar { flex-wrap:wrap; height:auto; padding-top:12px; padding-bottom:10px; row-gap:8px; }
   header.top nav { order:3; width:100%; display:flex; gap:20px; overflow-x:auto; }

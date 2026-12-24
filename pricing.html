@@ -19,7 +19,7 @@
 <header class="top"><div class="bar">
   <a class="name" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M19 27h26M19 38h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Sidenote</a>
   <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="videos.html">Videos</a><a href="pricing.html" class="on">Pricing</a><a href="faq.html">Questions</a></nav>
-  <a class="btn sm off" data-download="Download" href="download.html">Coming soon</a>
+  <a class="btn sm" data-download href="download.html">Get Sidenote</a>
 </div></header>
 <main>
   <section class="hero center">
@@ -33,6 +33,7 @@
       <div class="card hl"><div class="tag">New Year offer</div><div class="amount">₹499<small> / month</small></div><p><s>₹999</s> for every month you pay for in January 2027.</p></div>
       <div class="card"><div class="tag" style="color:var(--dim)">From February</div><div class="amount">₹999<small> / month</small></div><p>One payment, one month. Nothing renews by itself.</p></div>
     </div>
+    <p class="note">One price for both. The same account and the same subscription work on Mac and on Windows, on up to two computers.</p>
     <p class="small">You also need a Groq API key. Groq's free tier is enough for normal use; if you choose a paid Groq plan, that is between you and Groq.</p>
   <h3>How to pay</h3>
   <ol class="steps">
@@ -48,7 +49,10 @@
   <section class="last">
     <h2>Try it on your next call</h2>
     <p class="sub">Free from 25 December to 1 January. No payment details.</p>
-    <a class="btn off" data-download="Download for Mac" href="download.html">Download coming soon</a>
+    <div class="cta mid">
+      <a class="btn" data-os="mac" href="download.html?as=mac">Download for Mac</a>
+      <a class="btn ghost" data-os="windows" href="download.html?as=windows">Download for Windows</a>
+    </div>
   </section>
 
 
@@ -57,16 +61,6 @@
     <div style="margin-top:10px">© 2026 Sidenote.</div>
   </footer>
 </main>
-<script>
-// The download button and version come from appcast.json, the same file the app reads for updates.
-fetch("appcast.json", {cache: "no-store"}).then(r => r.json()).then(feed => {
-  if (!feed.download) return;
-  document.querySelectorAll("[data-download]").forEach(b => { b.classList.remove("off"); b.textContent = b.dataset.download || "Download for Mac"; });
-  document.querySelectorAll("[data-version]").forEach(v => v.textContent = "Version " + feed.version + " · macOS 14.4 or later · Apple silicon and Intel");
-}).catch(() => {});
-// Only one video plays at a time.
-document.querySelectorAll("video").forEach(v => v.addEventListener("play", () =>
-  document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); })));
-</script>
+<script src="site.js"></script>
 </body>
 </html>

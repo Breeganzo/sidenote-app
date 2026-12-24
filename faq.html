@@ -19,7 +19,7 @@
 <header class="top"><div class="bar">
   <a class="name" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M19 27h26M19 38h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Sidenote</a>
   <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="videos.html">Videos</a><a href="pricing.html">Pricing</a><a href="faq.html" class="on">Questions</a></nav>
-  <a class="btn sm off" data-download="Download" href="download.html">Coming soon</a>
+  <a class="btn sm" data-download href="download.html">Get Sidenote</a>
 </div></header>
 <main>
   <section class="hero center">
@@ -31,8 +31,8 @@
   <details><summary>Does anyone else hear or see anything?</summary><p>No. Sidenote never speaks, never joins the call, and adds nothing to your audio or video.</p></details>
   <details><summary>What leaves my Mac?</summary><p>Call audio, screenshots you take, your typed prompts and your notes go to Groq, under your own key, to produce the transcript and answers. Your email, subscription and an anonymous device code go to our account server. Nothing else.</p></details>
   <details><summary>Why do I need my own Groq key?</summary><p>It keeps your meeting data between you and Groq, and it keeps the price low. Creating a key takes a minute and is free.</p></details>
-  <details><summary>Does it work with Teams, Zoom and Google Meet?</summary><p>It hears whatever your Mac plays, so it does not depend on the meeting app. Hiding uses the same system feature in all of them, but check your own setup once before relying on it.</p></details>
-  <details><summary>Is there a Windows version?</summary><p>Not yet. Sidenote is Mac only.</p></details>
+  <details><summary>Does it work with Teams, Zoom and Google Meet?</summary><p>It hears whatever your computer plays, so it does not depend on the meeting app. Hiding uses the same system feature in all of them, but check your own setup once before relying on it.</p></details>
+  <details><summary>Is there a Windows version?</summary><p>Yes, for Windows 10 (version 2004 or later) and Windows 11. Get it from the <a href="download.html?as=windows">download page</a>. The first time you open it, Windows shows a blue "Windows protected your PC" box because Sidenote comes from an independent developer: click <b>More info</b>, then <b>Run anyway</b>. One account and one subscription work on both Mac and Windows.</p></details>
   <details><summary>Can I use it on two Macs?</summary><p>Yes, one account works on two Macs.</p></details>
   <details><summary>Where is it appropriate to use?</summary><p>Your own meetings, client calls, demos and presentations. Tell people when your workplace or local law requires consent for transcription. Do not use it in exams, proctored assessments or interviews where outside help is not allowed.</p></details>
   </section>
@@ -41,7 +41,10 @@
   <section class="last">
     <h2>Try it on your next call</h2>
     <p class="sub">Free from 25 December to 1 January. No payment details.</p>
-    <a class="btn off" data-download="Download for Mac" href="download.html">Download coming soon</a>
+    <div class="cta mid">
+      <a class="btn" data-os="mac" href="download.html?as=mac">Download for Mac</a>
+      <a class="btn ghost" data-os="windows" href="download.html?as=windows">Download for Windows</a>
+    </div>
   </section>
 
 
@@ -50,16 +53,6 @@
     <div style="margin-top:10px">© 2026 Sidenote.</div>
   </footer>
 </main>
-<script>
-// The download button and version come from appcast.json, the same file the app reads for updates.
-fetch("appcast.json", {cache: "no-store"}).then(r => r.json()).then(feed => {
-  if (!feed.download) return;
-  document.querySelectorAll("[data-download]").forEach(b => { b.classList.remove("off"); b.textContent = b.dataset.download || "Download for Mac"; });
-  document.querySelectorAll("[data-version]").forEach(v => v.textContent = "Version " + feed.version + " · macOS 14.4 or later · Apple silicon and Intel");
-}).catch(() => {});
-// Only one video plays at a time.
-document.querySelectorAll("video").forEach(v => v.addEventListener("play", () =>
-  document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); })));
-</script>
+<script src="site.js"></script>
 </body>
 </html>

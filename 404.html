@@ -20,7 +20,7 @@
 <header class="top"><div class="bar">
   <a class="name" href="/sidenote-app/index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><path d="M19 27h26M19 38h16" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Sidenote</a>
   <nav><a href="/sidenote-app/index.html">Home</a><a href="/sidenote-app/features.html">Features</a><a href="/sidenote-app/videos.html">Videos</a><a href="/sidenote-app/pricing.html">Pricing</a><a href="/sidenote-app/faq.html">Questions</a></nav>
-  <a class="btn sm off" data-download="Download" href="/sidenote-app/download.html">Coming soon</a>
+  <a class="btn sm" data-download href="/sidenote-app/download.html">Get Sidenote</a>
 </div></header>
 <main>
   <section class="hero center">
@@ -33,16 +33,6 @@
     <div style="margin-top:10px">© 2026 Sidenote.</div>
   </footer>
 </main>
-<script>
-// The download button and version come from appcast.json, the same file the app reads for updates.
-fetch("/sidenote-app/appcast.json", {cache: "no-store"}).then(r => r.json()).then(feed => {
-  if (!feed.download) return;
-  document.querySelectorAll("[data-download]").forEach(b => { b.classList.remove("off"); b.textContent = b.dataset.download || "Download for Mac"; });
-  document.querySelectorAll("[data-version]").forEach(v => v.textContent = "Version " + feed.version + " · macOS 14.4 or later · Apple silicon and Intel");
-}).catch(() => {});
-// Only one video plays at a time.
-document.querySelectorAll("video").forEach(v => v.addEventListener("play", () =>
-  document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); })));
-</script>
+<script src="/sidenote-app/site.js"></script>
 </body>
 </html>
